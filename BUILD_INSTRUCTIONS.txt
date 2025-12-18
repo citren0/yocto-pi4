@@ -1,0 +1,13 @@
+
+CREATE LAYERS:
+
+bitbake-layers add-layer ../meta-raspberrypi
+bitbake-layers add-layer ../meta-openembedded/meta-oe ../meta-openembedded/meta-multimedia ../meta-openembedded/meta-networking ../meta-openembedded/meta-python
+
+
+ADD TO conf/local.conf
+
+MACHINE="raspberrypi4-64"
+LICENSE_FLAGS_ACCEPTED:append = " synaptics-killswitch"
+
+

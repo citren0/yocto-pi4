@@ -1,0 +1,12 @@
+
+services:
+  dev:
+    container_name: dev
+    build: .
+    volumes:
+      - .:/yocto
+    networks:
+      - default
+
+networks:
+  default:
